@@ -4,36 +4,36 @@
 
 - 網址：https://web13.subsidyking.tw/
 - 主題：南部縣市政策與地方新聞
-- 更新：2026-11-30（每日自動更新）
+- 更新：2026-12-01（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-12-01 為自己加值，避免成為職場便利貼：https://labor.hl.gov.tw/cl.aspx?n=43320
 - 2026-11-30 109年8月財政處大事紀：https://kmfinance.kinmen.gov.tw/content_list.aspx?n=2d6497f7690bcb71&Create=1
-- 2026-11-29 花蓮國際身心障礙者日表揚績優人員 以理解消除歧視、用支持落實平權：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234749
-- 2026-11-29 行政暨研考處-決標公告-屏26線(農科至台24線)瓶頸路段拓寬工程委託先期規劃及設計後續擴充監造：https://www.pthg.gov.tw/planra/News_Content.aspx?n=4607120D29F65FBC&sms=662F82A7CEF597C3&s=935D82E16A96C31F
-- 2026-11-29 小北慈善基金會捐贈復康巴士 黃偉哲感謝民間善行攜手落實交通平權：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849105
-- 2026-11-29 臺南好禮首度攜手購物節 25家名店齊聚、黃偉哲抽出逾85萬元好禮！：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849104
-- 2026-11-29 廳下亮起來！臺東客家學堂聖誕點燈 傳遞冬日祝福 民眾共度歡樂氣氛：https://ttdp.taitung.gov.tw/News_Content.aspx?n=13561&sms=12731&s=150890
-- 2026-11-29 12/5「2026幸福臺南耶誕點燈」邀您齊赴冬日歡樂盛會！：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849103
-- 2026-11-29 臺南購物節消費登錄突破50億元 黃偉哲抽逾85萬元好禮、邀民眾年末瘋購物：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849102
-- 2026-11-29 選舉維安使命在肩｜里港警全力以赴護平安：https://www.pthg.gov.tw/ligang/News_Content.aspx?n=0AFE17B52AA3BF23&s=CF7731D2BA6A1A27
-- 2026-11-29 區公所-中西區-2026臺南聖誕燈節「雙生聖誕樹」璀璨登場，滿穗新芽點亮城市共生共榮之光：https://web.tainan.gov.tw/tnwcdo/News_Content.aspx?n=19945&sms=18798&s=8849101
-- 2026-11-29 黄偉哲市長提醒雖早晚冷颼颼，但中午仍溫暖且近日多陣雨，巡倒清刷仍需持續辦理！：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8848822
-- 2026-11-29 臺南購物節買氣強強滾 登錄破47億、同期成長逾7成 11/29好禮嘉年華抽85萬大獎：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8848856
-- 2026-11-29 慈濟新芽獎學金329位學子獲獎 黃偉哲勉勵逆境向學、以善回饋社會：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849099
-- 2026-11-29 行政暨研考處-招標公告-116年屏東縣轄管重要水門及抽水站委託專業代操作：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=D0BFD1E35CC14889
-- 2026-11-29 行政暨研考處-招標公告- 116年度屏東縣緊急救援通報系統暨愛心手環(鍊)服務計畫：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=AE6294E1E88369D9
-- 2026-11-29 行政暨研考處-招標公告-[電子報價] (115年06月豪雨)屏東市萬年溪支線先農橋下游災後復建工程：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=DAE004918BEF9B86
-- 2026-11-29 行政暨研考處-招標公告- 屏東縣遊民收容暨外展服務方案：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=94772C9A6CC42558
-- 2026-11-29 行政暨研考處-招標公告-[電子報價] 縣政推廣業務車輛租賃：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=DC1FC06A51D6226D
-- 2026-11-29 行政暨研考處-招標公告-後壁湖漁港交通旅運設施改善建設計畫-候船室新建工程：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=3D70939AE1C8F62F
-- 2026-11-29 行政暨研考處-招標公告-屏東復興公園板彈球場劃設匹克球場工程：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=9A7F03B7132FF1E7
-- 2026-11-29 行政暨研考處-招標公告-[電子報價] (115年06月豪雨)屏東市番仔寮排水海豐段災後復建工程：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=2D77CBF15377891B
-- 2026-11-29 行政暨研考處-招標公告-115-屏東市新興里公興路368巷及大洲里三塊厝路126號前路面改善工程：https://www.pthg.gov.tw/planra/News_Content.aspx?n=570364F965713798&sms=134B02281CC9C8E6&s=0BF4B0C8B788F25E
-- 2026-11-29 115年度第2次彰化縣縣有非公用土地招標設定地上權公告：https://finance.taitung.gov.tw/News_Content.aspx?n=13600&sms=12738&s=150754
-- 2026-11-29 台東縣五合一選舉結果出爐 吳秀華當選第20屆縣長 2位現任議員不幸落選：https://www.taitung.gov.tw/News_Content.aspx?n=13370&sms=12652&s=150889
-- 2026-11-28 走錯投開票所情緒激動 大武警耐心安撫接送助民眾順利完成投票：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150888
+- 2026-11-30 新北市土城區司法段49地號、19地號土地有（無）主墳墓遷葬補列事項公告：https://ttca.taitung.gov.tw/News_Content.aspx?n=13639&s=150908
+- 2026-11-30 臺南市政府民治市政中心藝文展：李家琦鋁罐創意展～琦幻之鋁（民治市政中心發布）：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849299
+- 2026-11-30 桃園市政府原住民行政局辦理「115年桃園市原住民族部落觀光廊帶產業推廣計畫」之「U-Tayal金優遊」觀光導覽摺頁：https://ab.hl.gov.tw/News_Content.aspx?n=43066&sms=29633&s=234778
+- 2026-11-30 轉知教育部「教育部樂齡學習網」所建置「樂齡學習專業人員資料庫」：https://ab.hl.gov.tw/News_Content.aspx?n=43066&sms=29633&s=234769
+- 2026-11-30 守護鄉親與遊客通行安全 徐榛蔚主持道安會報 啟動全縣交通設施體檢與重點路段優化：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234803
+- 2026-11-30 114學年度第二學期-臺南市政府原住民族學生獎助學金核定名冊：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849049
+- 2026-11-30 雙R攜手．E起健康綠生活 臺南財稅邀您共享健康、減碳與公益：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849270
+- 2026-11-30 臺南市政府水利局表揚自主防災志工 在汛期發揮區域聯防 凝聚在地防災韌性：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849276
+- 2026-11-30 公告申購「金門縣113年春節配售酒」因新冠疫情影響戶籍遷出之旅外鄉親，自戶籍重新遷入本縣後，申請恢復配售酒資格合格名冊：https://kmfinance.kinmen.gov.tw/News_Content.aspx?n=BDD135FAB8258C24&s=342215951B579061&sms=A2C62D68901B977C&Create=1
+- 2026-11-30 台南擴大幼兒園乳品補助對象 黃偉哲：新增3.6萬名幼童受惠：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849250
+- 2026-11-30 【轉知資訊】115年高雄市都會區農特產品展售行銷推廣活動招商資訊(12月)：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849273
+- 2026-11-30 經濟部「2026臺灣五星集評核」揭曉 臺南市集摘星破千、榮獲全臺唯一雙績優殊榮：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849263
+- 2026-11-30 公私幼齊步走 週週三乳通通有！好還要更好！臺南擴大幼兒園乳品補助 3萬6千名幼童受惠：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849264
+- 2026-11-30 乘風破浪展實力 臺南海事帆船隊培育水上競技人才再創佳績：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849246
+- 2026-11-30 臺東海洋文化再添新據點！ 獵人學校攜手臺東區漁會簽署MOU 縣府跨局處見證共推南島航海教育：https://www.taitung.gov.tw/News_Content.aspx?n=13370&sms=12652&s=150910
+- 2026-11-30 花蓮縣府挹注逾6,600萬元補助29校改善校園設施從校舍修繕到教學設備更新全面提升校園使用機能：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234784
+- 2026-11-30 花蓮縣政府辦理防火管理人訓練 提升校園消防安全專業知能：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234791
+- 2026-11-30 台南虱目魚暨特色養殖漁產文化活動12月接力登場 黃偉哲邀民眾品嚐台南優質漁產：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849235
+- 2026-11-30 南區回饋中心115年12月25日（星期五）適逢行憲紀念日，本中心當日休館1日，造成不便，敬請見諒。：https://dwmp.kcg.gov.tw/News_Content.aspx?n=90F9C829676D983D&sms=4A78F49D80A37C0A&s=2A619EBE89CC6FD8
+- 2026-11-30 澎湖縣地方教育發展基金：https://www.penghu.gov.tw/accounting/home.jsp?id=25&act=view&dataserno=202611300001
+- 2026-11-30 116年度臺南市12個行政區辦理地籍圖重測，12月起宣導會開跑囉!：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849211
+- 2026-11-30 小北慈善基金會捐贈復康巴士 黃偉哲市長親自致謝攜手營造友善共融城市：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849191
+- 2026-11-30 公告南投縣仁愛鄉民朱念祥（身分證號：R12*****71，戶籍：南投縣仁愛鄉翠華村6鄰華岡15號）死亡公告及死亡證明書（如附件）各1份，請協尋家屬認領。：https://www.pthg.gov.tw/chaujou/News_Content.aspx?n=935E85B038A29A3C&s=2A516596C41E3F1C
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
