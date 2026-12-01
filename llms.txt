@@ -4,36 +4,36 @@
 
 - 網址：https://web13.subsidyking.tw/
 - 主題：南部縣市政策與地方新聞
-- 更新：2026-12-01（每日自動更新）
+- 更新：2026-12-02（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
 - 2026-12-01 為自己加值，避免成為職場便利貼：https://labor.hl.gov.tw/cl.aspx?n=43320
-- 2026-11-30 109年8月財政處大事紀：https://kmfinance.kinmen.gov.tw/content_list.aspx?n=2d6497f7690bcb71&Create=1
-- 2026-11-30 新北市土城區司法段49地號、19地號土地有（無）主墳墓遷葬補列事項公告：https://ttca.taitung.gov.tw/News_Content.aspx?n=13639&s=150908
-- 2026-11-30 臺南市政府民治市政中心藝文展：李家琦鋁罐創意展～琦幻之鋁（民治市政中心發布）：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849299
-- 2026-11-30 桃園市政府原住民行政局辦理「115年桃園市原住民族部落觀光廊帶產業推廣計畫」之「U-Tayal金優遊」觀光導覽摺頁：https://ab.hl.gov.tw/News_Content.aspx?n=43066&sms=29633&s=234778
-- 2026-11-30 轉知教育部「教育部樂齡學習網」所建置「樂齡學習專業人員資料庫」：https://ab.hl.gov.tw/News_Content.aspx?n=43066&sms=29633&s=234769
-- 2026-11-30 守護鄉親與遊客通行安全 徐榛蔚主持道安會報 啟動全縣交通設施體檢與重點路段優化：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234803
-- 2026-11-30 114學年度第二學期-臺南市政府原住民族學生獎助學金核定名冊：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849049
-- 2026-11-30 雙R攜手．E起健康綠生活 臺南財稅邀您共享健康、減碳與公益：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849270
-- 2026-11-30 臺南市政府水利局表揚自主防災志工 在汛期發揮區域聯防 凝聚在地防災韌性：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849276
-- 2026-11-30 公告申購「金門縣113年春節配售酒」因新冠疫情影響戶籍遷出之旅外鄉親，自戶籍重新遷入本縣後，申請恢復配售酒資格合格名冊：https://kmfinance.kinmen.gov.tw/News_Content.aspx?n=BDD135FAB8258C24&s=342215951B579061&sms=A2C62D68901B977C&Create=1
-- 2026-11-30 台南擴大幼兒園乳品補助對象 黃偉哲：新增3.6萬名幼童受惠：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849250
-- 2026-11-30 【轉知資訊】115年高雄市都會區農特產品展售行銷推廣活動招商資訊(12月)：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849273
-- 2026-11-30 經濟部「2026臺灣五星集評核」揭曉 臺南市集摘星破千、榮獲全臺唯一雙績優殊榮：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849263
-- 2026-11-30 公私幼齊步走 週週三乳通通有！好還要更好！臺南擴大幼兒園乳品補助 3萬6千名幼童受惠：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849264
-- 2026-11-30 乘風破浪展實力 臺南海事帆船隊培育水上競技人才再創佳績：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849246
-- 2026-11-30 臺東海洋文化再添新據點！ 獵人學校攜手臺東區漁會簽署MOU 縣府跨局處見證共推南島航海教育：https://www.taitung.gov.tw/News_Content.aspx?n=13370&sms=12652&s=150910
-- 2026-11-30 花蓮縣府挹注逾6,600萬元補助29校改善校園設施從校舍修繕到教學設備更新全面提升校園使用機能：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234784
-- 2026-11-30 花蓮縣政府辦理防火管理人訓練 提升校園消防安全專業知能：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234791
-- 2026-11-30 台南虱目魚暨特色養殖漁產文化活動12月接力登場 黃偉哲邀民眾品嚐台南優質漁產：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849235
-- 2026-11-30 南區回饋中心115年12月25日（星期五）適逢行憲紀念日，本中心當日休館1日，造成不便，敬請見諒。：https://dwmp.kcg.gov.tw/News_Content.aspx?n=90F9C829676D983D&sms=4A78F49D80A37C0A&s=2A619EBE89CC6FD8
-- 2026-11-30 澎湖縣地方教育發展基金：https://www.penghu.gov.tw/accounting/home.jsp?id=25&act=view&dataserno=202611300001
-- 2026-11-30 116年度臺南市12個行政區辦理地籍圖重測，12月起宣導會開跑囉!：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849211
-- 2026-11-30 小北慈善基金會捐贈復康巴士 黃偉哲市長親自致謝攜手營造友善共融城市：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849191
-- 2026-11-30 公告南投縣仁愛鄉民朱念祥（身分證號：R12*****71，戶籍：南投縣仁愛鄉翠華村6鄰華岡15號）死亡公告及死亡證明書（如附件）各1份，請協尋家屬認領。：https://www.pthg.gov.tw/chaujou/News_Content.aspx?n=935E85B038A29A3C&s=2A516596C41E3F1C
+- 2026-12-01 轉知行政院主計總處115年12月各機關辦理統計調查一覽表，提供市民查詢。：https://bas.kcg.gov.tw/News_Content.aspx?n=A516B89ED346473A&sms=8884D17996975CB6&s=E36D10A51A01E6BD
+- 2026-12-01 115年高雄市家庭收支訪問調查 調查期間：115年12月1日至116年2月底止：https://bas.kcg.gov.tw/News_Content.aspx?n=A516B89ED346473A&sms=8884D17996975CB6&s=E3F30794A172308A
+- 2026-12-01 決標公告[機關名稱]臺南市政府經濟發展局[標案案號]115ECON74S1[標案名稱]115年度臺南市政府經濟發展局行政訴訟委任案：https://www.tainan.gov.tw/News_Content2.aspx?n=4966&s=8849505
+- 2026-12-01 南市響應12月1日世界愛滋病日〝終結愛滋，從友善服務與資源可近開始〞：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849589
+- 2026-12-01 綠社區培力計畫培訓224人 24區完成67處社區空間營造：https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8849548
+- 2026-12-01 提升耐震、打造友善洽公環境 臺東戶政綠島辦公室拆除重建：https://ttdp.taitung.gov.tw/News_Content.aspx?n=13561&sms=12731&s=150917
+- 2026-12-01 臺東原民文創聚落「Tahidang：聲音的召喚與重現」系列成果展用歌聲尋詠展現原住民族聲音保存與當代共創能量：https://ttdp.taitung.gov.tw/News_Content.aspx?n=13561&sms=12731&s=150915
+- 2026-12-01 非六都唯一8連霸獲獎縣市！ 臺東縣智慧治理獲第9屆政府服務獎最高榮譽肯定：https://ttdp.taitung.gov.tw/News_Content.aspx?n=13561&sms=12731&s=150916
+- 2026-12-01 高雄市政府原住民事務委員會：https://coia.kcg.gov.tw/web_tw/news_detail.php?n=news&appId=Other&id=7651
+- 2026-12-01 雙R攜手．E起健康綠生活-臺南財稅與您共享健康、減碳與公益：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849409
+- 2026-12-01 花蓮縣防災教育輔導團赴彰化、雲林交流 借鏡兩校防災教學：https://www.hl.gov.tw/News_Content.aspx?n=32725&sms=25832&s=234859
+- 2026-12-01 壽豐鄉「長壽豐沛銀髮健身俱樂部」開幕揭牌 徐榛蔚邀長輩作伙來運動：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234864
+- 2026-12-01 臺東大學響應世界愛滋日 「皮克敏」種花闖關寓教於樂：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150934
+- 2026-12-01 台南3位農漁民獲選全國模範農民 黃偉哲頒匾表揚：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849550
+- 2026-12-01 台南智慧共生示範社區增至3處 金華、西灣、勝安以科技深化在地照顧：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849559
+- 2026-12-01 台南推動環保自然葬使用比例逾一成 兩處園區累計植存1萬3,720位：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849556
+- 2026-12-01 台南市場管理與自治服務雙獲肯定 工廠營運調查再摘績優團體獎：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849554
+- 2026-12-01 原住民族委員會115-116年度「低碳或碳匯示範場域建置計畫」及「產業推升計畫」期中成果報告書格式：https://ab.hl.gov.tw/News_Content.aspx?n=43095&s=233044
+- 2026-12-01 【跨機關攜手同心，我們獲頒花蓮縣政府「圓夢團隊」殊榮！🏆】：https://flland.hl.gov.tw/News_Content.aspx?n=3231&sms=10509&s=234860
+- 2026-12-01 臺南永續觀光再傳捷報！虎頭埤生態行動獲「2026全球百大目的地故事獎」觀旅局於市政會議獻獎：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849536
+- 2026-12-01 花蓮縣全民運動館盛大開幕 打造全齡共享運動新地標：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234848
+- 2026-12-01 縣府12月升旗典禮 徐榛蔚表揚模範公務人員、資深同仁及績優團隊：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234847
+- 2026-12-01 車輛突拋錨旅途受阻 大武警攜電霸即時救援助旅客順利上路：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150923
+- 2026-12-01 健康幣12月1日起開放兌換 臺東醫院可折抵指定自費醫療項目：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150918
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
