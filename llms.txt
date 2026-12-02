@@ -4,36 +4,36 @@
 
 - 網址：https://web13.subsidyking.tw/
 - 主題：南部縣市政策與地方新聞
-- 更新：2026-12-02（每日自動更新）
+- 更新：2026-12-03（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
-- 2026-12-01 為自己加值，避免成為職場便利貼：https://labor.hl.gov.tw/cl.aspx?n=43320
-- 2026-12-01 轉知行政院主計總處115年12月各機關辦理統計調查一覽表，提供市民查詢。：https://bas.kcg.gov.tw/News_Content.aspx?n=A516B89ED346473A&sms=8884D17996975CB6&s=E36D10A51A01E6BD
-- 2026-12-01 115年高雄市家庭收支訪問調查 調查期間：115年12月1日至116年2月底止：https://bas.kcg.gov.tw/News_Content.aspx?n=A516B89ED346473A&sms=8884D17996975CB6&s=E3F30794A172308A
-- 2026-12-01 決標公告[機關名稱]臺南市政府經濟發展局[標案案號]115ECON74S1[標案名稱]115年度臺南市政府經濟發展局行政訴訟委任案：https://www.tainan.gov.tw/News_Content2.aspx?n=4966&s=8849505
-- 2026-12-01 南市響應12月1日世界愛滋病日〝終結愛滋，從友善服務與資源可近開始〞：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849589
-- 2026-12-01 綠社區培力計畫培訓224人 24區完成67處社區空間營造：https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8849548
-- 2026-12-01 提升耐震、打造友善洽公環境 臺東戶政綠島辦公室拆除重建：https://ttdp.taitung.gov.tw/News_Content.aspx?n=13561&sms=12731&s=150917
-- 2026-12-01 臺東原民文創聚落「Tahidang：聲音的召喚與重現」系列成果展用歌聲尋詠展現原住民族聲音保存與當代共創能量：https://ttdp.taitung.gov.tw/News_Content.aspx?n=13561&sms=12731&s=150915
-- 2026-12-01 非六都唯一8連霸獲獎縣市！ 臺東縣智慧治理獲第9屆政府服務獎最高榮譽肯定：https://ttdp.taitung.gov.tw/News_Content.aspx?n=13561&sms=12731&s=150916
-- 2026-12-01 高雄市政府原住民事務委員會：https://coia.kcg.gov.tw/web_tw/news_detail.php?n=news&appId=Other&id=7651
-- 2026-12-01 雙R攜手．E起健康綠生活-臺南財稅與您共享健康、減碳與公益：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849409
-- 2026-12-01 花蓮縣防災教育輔導團赴彰化、雲林交流 借鏡兩校防災教學：https://www.hl.gov.tw/News_Content.aspx?n=32725&sms=25832&s=234859
-- 2026-12-01 壽豐鄉「長壽豐沛銀髮健身俱樂部」開幕揭牌 徐榛蔚邀長輩作伙來運動：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234864
-- 2026-12-01 臺東大學響應世界愛滋日 「皮克敏」種花闖關寓教於樂：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150934
-- 2026-12-01 台南3位農漁民獲選全國模範農民 黃偉哲頒匾表揚：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849550
-- 2026-12-01 台南智慧共生示範社區增至3處 金華、西灣、勝安以科技深化在地照顧：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849559
-- 2026-12-01 台南推動環保自然葬使用比例逾一成 兩處園區累計植存1萬3,720位：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849556
-- 2026-12-01 台南市場管理與自治服務雙獲肯定 工廠營運調查再摘績優團體獎：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849554
-- 2026-12-01 原住民族委員會115-116年度「低碳或碳匯示範場域建置計畫」及「產業推升計畫」期中成果報告書格式：https://ab.hl.gov.tw/News_Content.aspx?n=43095&s=233044
-- 2026-12-01 【跨機關攜手同心，我們獲頒花蓮縣政府「圓夢團隊」殊榮！🏆】：https://flland.hl.gov.tw/News_Content.aspx?n=3231&sms=10509&s=234860
-- 2026-12-01 臺南永續觀光再傳捷報！虎頭埤生態行動獲「2026全球百大目的地故事獎」觀旅局於市政會議獻獎：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849536
-- 2026-12-01 花蓮縣全民運動館盛大開幕 打造全齡共享運動新地標：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234848
-- 2026-12-01 縣府12月升旗典禮 徐榛蔚表揚模範公務人員、資深同仁及績優團隊：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234847
-- 2026-12-01 車輛突拋錨旅途受阻 大武警攜電霸即時救援助旅客順利上路：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150923
-- 2026-12-01 健康幣12月1日起開放兌換 臺東醫院可折抵指定自費醫療項目：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150918
+- 2026-12-02 (115)萬丹鄉新鐘村進學路道路改善工程：https://www.pthg.gov.tw/News_Content.aspx?n=B68F14A72352F01B&sms=005A2550B913B6A3&s=0E3DB4A6FD9032B5
+- 2026-12-02 臺東縣環境保護局：https://ttac.taitung.gov.tw/opencases.asp?op_=show&aid=71144
+- 2026-12-02 臺東縣綠島鄉公所116年度補（捐）助經費公告及「臺東縣綠島鄉對機關學校團體補（捐）助經費處理作業要點」：https://kccdo.kcg.gov.tw/News_Content.aspx?n=8433BBAE0DAE9117&sms=0319C17F89121E1E&s=5E7B494E60D51791
+- 2026-12-02 國樂跨界玩出新花樣 皇媂女子樂團演奏會11/15登場：https://kmtd.kinmen.gov.tw/News_Content.aspx?n=CE79EFB4EF1F256C&sms=A2C62D68901B977C&s=64C8244FE8C0BA87
+- 2026-12-02 轉知勞動部勞動力發展署北基宜花金馬分署辦理「116年度第1次推 動辦理原住民失業者職業訓練」提案單位說明會：https://ab.hl.gov.tw/News_Content.aspx?n=43066&sms=29633&s=234896
+- 2026-12-02 Sisigu 獅子鄉公所-最新消息-【補助獎勵】116年度「原住民族經濟永續發展計畫－創業共好計畫、創新成長計畫」申請須知：https://www.pthg.gov.tw/townszt/News_Content.aspx?n=824388DE01926AA6&s=A2C518693725145D
+- 2026-12-02 屏東縣海洋及漁業事務管理所-最新訊息-屏東縣政府衛生局女性藥癮者支持服務方案宣導影片：https://www.pthg.gov.tw/pt-mfam/News_Content.aspx?n=6D5C643DFE059C95&s=16249708B2504A1A
+- 2026-12-02 南州鄉公所-最新消息-【公告】116年300億元中央擴大租金補貼專案計畫租金補貼受理申請公告：https://www.pthg.gov.tw/nanchoue/News_Content.aspx?n=2FEC412F560C7E51&sms=4B2B1AB4B23E7EA8&s=92EC621BF334757F
+- 2026-12-02 滿州鄉公所-最新消息-全民健康保險保險費補助方案調整公告：https://www.pthg.gov.tw/TownMto/News_Content.aspx?n=0F70F2169DDED403&sms=90BEB862317E93FC&s=0E0BAC38584C490B
+- 2026-12-02 臺南市國民中小學學生獨立研究競賽作品繽紛多元 78件作品同台較勁、跨域展能：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849764
+- 2026-12-02 關於公務人員請假規則（以下簡稱請假規則）第3條第1項 第4款所定娩假及流產假之起算規定一案。：https://www.pthg.gov.tw/towngto/News_Content.aspx?n=D92619E6915EF28B&sms=1B59AF0B9C78B542&s=88C17712333A5976
+- 2026-12-02 「東遊山間 健康趴趴走」12月5日國福運動園區登場 邀鄉親午後漫步美崙溪畔：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234899
+- 2026-12-02 屏東即日起擴大公費帶狀疱疹疫苗補助對象 年齡門檻下修至50歲：https://www.pthg.gov.tw/News_Content.aspx?n=EC690F93E81FF22D&s=6BFE6F8537FC4D20
+- 2026-12-02 高樹鄉公所-公務福利業務最新訊息-檢送屏東縣政府新增特約商店：https://www.pthg.gov.tw/towngto/News_Content.aspx?n=F90E858C3F180655&sms=1B59AF0B9C78B542&s=A964E645A01653E8
+- 2026-12-02 2026戀戀197自行車賽12/6登場 東警全力護航守護賽道安全：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150947
+- 2026-12-02 成功警會同監理機關銷毀5輛違規車輛 從源頭守護交通安全：https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=150946
+- 2026-12-02 深耕品德與正向輔導有成 南市表揚13所品德教育特色學校與49位獲獎良師 共同打造友善校園：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849805
+- 2026-12-02 饒慶鈴出席跨域合作成果記者會 感謝女力縣市並肩前行：https://www.taitung.gov.tw/News_Content.aspx?n=13370&sms=12652&s=150944
+- 2026-12-02 花蓮AI教育扎根有成！總統盃AI素養爭霸賽勇奪金獎榮譽從課堂探索到全國競技國中小代表隊合力摘下八項榮譽：https://www.hl.gov.tw/News_Content.aspx?n=32725&sms=25832&s=234898
+- 2026-12-02 旗山天后宮-媽祖平安券：https://khmice.kcg.gov.tw/xmdoc/cont?xsmsid=0Q274400919799849722
+- 2026-12-02 115-大潮州地下水補注湖環境維護工程：https://www.pthg.gov.tw/News_Content.aspx?n=B68F14A72352F01B&s=34A5B52DD9FE9068
+- 2026-12-02 南市社會局推動社會處方箋 串聯醫療、社福與社區資源打造在地支持網絡：https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8849760
+- 2026-12-02 高樹鄉公所-訊息公告-教育部116年3月臺灣台語語言能力認證考試資訊：https://www.pthg.gov.tw/towngto/News_Content.aspx?n=9DB3244D31F05135&s=ADBFA10D8C9493EE
+- 2026-12-02 中華東路道路改善工程進入完工階段 人車分流打造安全順暢通行環境：https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849772
+- 2026-12-02 【花蓮好室招租中】中美好室，等你入住！：https://flland.hl.gov.tw/News_Content.aspx?n=3231&sms=10509&s=234897
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
